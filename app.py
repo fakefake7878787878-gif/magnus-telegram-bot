@@ -1,5 +1,6 @@
 ```python
 import os
+import asyncio
 import logging
 
 from telegram import Update
@@ -94,6 +95,4 @@ async def main():
         await telegram_app.shutdown()
 
 if __name__ == "__main__":
-    import asyncio
     asyncio.run(main())
-```

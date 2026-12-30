@@ -20,10 +20,12 @@ TOKEN = os.getenv("BOT_TOKEN")
 PORT = int(os.getenv("PORT", 10000))
 
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
+    chat_id = update.effective_chat.id
+
     await update.message.reply_text(
-        "👋 Welcome to Magnus Pro Bot!\n\n"
-        "Bot successfully started."
-    )
+        f"Magnus Pro Bot Active! 🚀\n\n"
+        f"Your Chat ID: {chat_id}"
+    ) 
 
 async def help_command(update: Update, context: ContextTypes.DEFAULT_TYPE):
     await update.message.reply_text(
